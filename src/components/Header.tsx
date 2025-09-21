@@ -11,7 +11,7 @@ const Header = ({ onHRLogin }: HeaderProps) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const handleResumeCheck = () => {
-    window.open("https://app.resumesranker.com/", "_blank");
+    window.open("https://innomatics-research-labs-hag7vpaopbyycyu42pu65t.streamlit.app/", "_blank");
   };
 
   return (
